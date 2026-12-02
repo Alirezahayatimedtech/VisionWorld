@@ -1,5 +1,7 @@
 # VisionWorld
 
+**[Dataset download links and acquisition guide](data/DATASETS.md)**
+
 ## A patient-conditioned digital twin of human visual function using interactive 3D environments and embodied AI
 
 **Status:** Research proposal and initial software scaffold. Not a validated digital twin, diagnostic device or therapeutic system.
