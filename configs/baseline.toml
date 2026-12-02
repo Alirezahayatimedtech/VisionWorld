@@ -1,0 +1,7 @@
+# Proposed experiment configuration. No trained models or acquired data.
+seed = 42
+disease = "glaucoma"
+clinical_input = "measured_perimetry"
+split_unit = "participant"
+primary_comparison = ["M3", "M2"]
+primary_endpoint = "pending_data_audit"

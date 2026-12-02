@@ -1,0 +1,6 @@
+"""World adapter contract. Ground-truth scene metadata is evaluation-only."""
+from typing import Protocol, Any
+
+class World(Protocol):
+    def reset(self, scene_id: str, seed: int) -> Any: ...
+    def step(self, action: Any) -> Any: ...
