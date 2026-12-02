@@ -1,5 +1,7 @@
 # Dataset acquisition and governance
 
+**[Dataset download links and acquisition guide](../data/DATASETS.md)**
+
 | Dataset | Expected role | Audit before use |
 |---|---|---|
 | [Harvard-GF](https://huggingface.co/datasets/harvardairobotics/Harvard-GF) | OCT to VF | license, participant IDs, duplicates, VF units |
